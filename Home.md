@@ -1,3 +1,5 @@
 Welcome to the lambdaECSTaskScaling wiki!
 
-Here is the architecture Diagram
+Architecture Diagram
+
+![Alt](images/ecsLambdaScaling.png)
